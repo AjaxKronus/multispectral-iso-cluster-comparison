@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 342" font-family="Arial,sans-serif">
+<rect width="100%" height="100%" rx="12" fill="#10283b"/>
+<text x="28" y="43" fill="white" font-size="21" font-weight="bold">ISO Cluster  /  Effective number of groups</text>
+<text x="28" y="88" font-size="16" fill="#dcebf4">Pixels / 6 groups</text>
+<rect x="210" y="72" width="448" height="20" fill="#203e51" rx="3"/>
+<rect x="210" y="72" width="284.85" height="20" fill="#5bd4bc" rx="3"/>
+<text x="766" y="88" text-anchor="end" font-size="16" fill="white">5.79</text>
+<text x="28" y="129" font-size="16" fill="#dcebf4">Pixels / 8 groups</text>
+<rect x="210" y="113" width="448" height="20" fill="#203e51" rx="3"/>
+<rect x="210" y="113" width="343.25" height="20" fill="#5bd4bc" rx="3"/>
+<text x="766" y="129" text-anchor="end" font-size="16" fill="white">6.98</text>
+<text x="28" y="170" font-size="16" fill="#dcebf4">Pixels / 10 groups</text>
+<rect x="210" y="154" width="448" height="20" fill="#203e51" rx="3"/>
+<rect x="210" y="154" width="389.92" height="20" fill="#5bd4bc" rx="3"/>
+<text x="766" y="170" text-anchor="end" font-size="16" fill="white">7.93</text>
+<text x="28" y="211" font-size="16" fill="#dcebf4">Segments / 2 groups</text>
+<rect x="210" y="195" width="448" height="20" fill="#203e51" rx="3"/>
+<rect x="210" y="195" width="95.56" height="20" fill="#5bd4bc" rx="3"/>
+<text x="766" y="211" text-anchor="end" font-size="16" fill="white">1.94</text>
+<text x="28" y="252" font-size="16" fill="#dcebf4">Segments / 6 groups</text>
+<rect x="210" y="236" width="448" height="20" fill="#203e51" rx="3"/>
+<rect x="210" y="236" width="282.46" height="20" fill="#5bd4bc" rx="3"/>
+<text x="766" y="252" text-anchor="end" font-size="16" fill="white">5.75</text>
+<text x="28" y="293" font-size="16" fill="#dcebf4">Segments / 10 groups</text>
+<rect x="210" y="277" width="448" height="20" fill="#203e51" rx="3"/>
+<rect x="210" y="277" width="448.00" height="20" fill="#5bd4bc" rx="3"/>
+<text x="766" y="293" text-anchor="end" font-size="16" fill="white">9.11</text>
+</svg>
